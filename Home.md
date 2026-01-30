@@ -1,7 +1,8 @@
 # 🏠 SurveyNav Wiki Home
-Updated: 2026-01-16 01:06
+Updated: 2026-01-30 02:41
 
 ## 📜 Build History (latest 20)
+- [SW-2-steps](https://github.com/ishizuki-tech/SurveyNav2025/wiki/SW-2-steps)
 - [v1.2.0-20260116-005837](https://github.com/ishizuki-tech/SurveyNav2025/wiki/v1.2.0-20260116-005837)
 - [v1.0.0-20251218-010112](https://github.com/ishizuki-tech/SurveyNav2025/wiki/v1.0.0-20251218-010112)
 - [v1.0-20251202-2019](https://github.com/ishizuki-tech/SurveyNav2025/wiki/v1.0-20251202-2019)
